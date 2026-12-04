@@ -18,6 +18,9 @@ return {
         "lua_ls",
         "emmet_language_server",
       },
+      automatic_enable = {
+        exclude = {"gitlab_duo"},
+      },
     },
   }
 }
