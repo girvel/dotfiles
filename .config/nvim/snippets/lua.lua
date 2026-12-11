@@ -9,7 +9,6 @@ end
 
 local lua_path = function(posix_path)
   return posix_path
-    :gsub("/mnt/d/workshop/engine/", "")
     :gsub("%.([^%.]*)$", "")
     :gsub("/", ".")
 end

@@ -35,7 +35,7 @@ opt.init = function()
   vim.api.nvim_create_autocmd("VimEnter", {
     pattern = "*",
     callback = function()
-      local _, _, title = vim.fn.getcwd():find("/([^/]*)$")
+      local title = vim.fn.fnamemodify(vim.fn.getcwd(), ":t")
       vim.opt.titlestring = (title or "/"):upper()
     end,
   })

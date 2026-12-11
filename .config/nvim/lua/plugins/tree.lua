@@ -18,7 +18,7 @@ return {
               local extension = node.name:match("%.([^%.]+)$")
               extension = extension and extension:lower()
               if xdg_extensions[extension] then
-                vim.fn.jobstart({"xdg-open", node.absolute_path}, {detach = true})
+                vim.ui.open(node.absolute_path)
                 return
               end
             end
