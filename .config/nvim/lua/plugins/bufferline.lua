@@ -83,8 +83,8 @@ return {
     Api.rumap("n", "<C-S-o>", Api.go_to_prev_listed_buffer, {})
 
     -- create tab for the buffer if modified
-    vim.api.nvim_create_autocmd("BufModifiedSet", {
-      pattern = "*",
+    vim.api.nvim_create_autocmd("OptionSet", {
+      pattern = "modified",
       callback = function(args)
         local buf = args.buf
         if not vim.bo[buf].buflisted and vim.bo[buf].modified then
